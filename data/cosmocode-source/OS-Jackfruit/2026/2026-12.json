@@ -1,0 +1,150 @@
+{
+  "checksum": "sha256:3b3a8f8511cd87bb51a06dce93aa8cf51ca3bbc02b03adb1dd756d7a489209a2",
+  "clones": [
+    {
+      "count": 0,
+      "date": "2026-11-22",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-23",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-24",
+      "uniques": 0
+    },
+    {
+      "count": 1,
+      "date": "2026-11-25",
+      "uniques": 1
+    },
+    {
+      "count": 0,
+      "date": "2026-11-26",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-27",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-28",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-29",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-30",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-01",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-02",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-03",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-04",
+      "uniques": 0
+    },
+    {
+      "count": 1,
+      "date": "2026-12-05",
+      "uniques": 1
+    }
+  ],
+  "month": "2026-12",
+  "referrers": [],
+  "repo": "cosmocode-source/OS-Jackfruit",
+  "views": [
+    {
+      "count": 0,
+      "date": "2026-11-22",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-23",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-24",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-25",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-26",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-27",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-28",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-29",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-11-30",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-01",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-02",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-03",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-04",
+      "uniques": 0
+    },
+    {
+      "count": 0,
+      "date": "2026-12-05",
+      "uniques": 0
+    }
+  ]
+}
